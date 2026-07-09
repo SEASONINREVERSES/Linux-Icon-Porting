@@ -1,0 +1,6 @@
+{
+  "name": "KDE to Android Icon Porter",
+  "description": "Automatically port icons from the KDE Store (tar.gz) to Android, map them to popular apps with Gemini AI, and compile them into packages for launchers like Nova, Niagara, etc.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
